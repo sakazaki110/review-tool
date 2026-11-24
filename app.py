@@ -142,7 +142,7 @@ if st.button("口コミを整形する（無料ロジック版）"):
             else:
                 return "background-color: #f0f0f0"
 
-        styled_df = df.style.applymap(color_sentiment, subset=["評価"])
+        styled_df = df.style.map(color_sentiment, subset=["評価"])
         st.dataframe(styled_df)
 
     else:
